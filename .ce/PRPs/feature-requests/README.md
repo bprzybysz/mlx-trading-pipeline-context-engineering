@@ -1,3 +1,10 @@
+---
+type: user
+source: target-project
+created: "2025-11-07T20:48:30Z"
+updated: "2025-11-07T20:48:30Z"
+---
+
 # Product Requirements Prompts (PRPs)
 
 ## Overview

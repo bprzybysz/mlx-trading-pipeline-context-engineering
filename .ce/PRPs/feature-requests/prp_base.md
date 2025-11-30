@@ -1,3 +1,10 @@
+---
+type: user
+source: target-project
+created: "2025-11-07T20:48:30Z"
+updated: "2025-11-07T20:48:30Z"
+---
+
 # PRP Template: [Feature Name]
 
 ## 1. Feature Overview
